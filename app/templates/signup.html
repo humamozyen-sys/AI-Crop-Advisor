@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign Up — AI Crop Advisor</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+  <script>
+    (function(){
+      var t = localStorage.getItem("crop_advisor_theme");
+      if (t) document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+</head>
+<body>
+  <div class="auth-page">
+    <div class="auth-card">
+      <div class="auth-brand">
+        <span class="auth-brand-icon">🌾</span>
+        <h1 class="auth-brand-title">AI Crop Advisor</h1>
+      </div>
+
+      <!-- Step 1: account details -->
+      <div id="stepSignup">
+        <h2 class="auth-card-title">Create Account</h2>
+        <form id="signupForm">
+          <label class="form-label">Email
+            <input type="email" id="signupEmail" required placeholder="you@example.com" />
+          </label>
+          <label class="form-label">Password <span class="hint">(min 8 chars, include a number)</span>
+            <input type="password" id="signupPassword" required placeholder="••••••••" />
+          </label>
+          <label class="form-label">Confirm Password
+            <input type="password" id="signupConfirm" required placeholder="••••••••" />
+          </label>
+          <div id="signupError" class="form-error hidden"></div>
+          <button type="submit" class="btn-submit" id="signupBtn">Send Verification Code</button>
+        </form>
+        <p class="auth-switch">Already have an account? <a href="/login">Login</a></p>
+      </div>
+
+      <!-- Step 2: OTP verification -->
+      <div id="stepOtp" class="hidden">
+        <h2 class="auth-card-title">Verify Email</h2>
+        <p class="auth-subtitle">Enter the 6-digit code sent to <strong id="otpEmailLabel"></strong></p>
+        <form id="otpForm">
+          <label class="form-label">Verification Code
+            <input type="text" id="otpCode" required maxlength="6" placeholder="123456" autocomplete="one-time-code" />
+          </label>
+          <div id="otpError" class="form-error hidden"></div>
+          <button type="submit" class="btn-submit" id="otpBtn">Verify &amp; Continue</button>
+        </form>
+        <p class="auth-switch"><a href="#" id="backToSignup">← Back</a></p>
+      </div>
+    </div>
+  </div>
+  <script>
+    const TOKEN_KEY   = "crop_advisor_jwt";
+    const PENDING_OTP_EMAIL_KEY = "crop_advisor_pending_otp_email";
+    const MIN_PW      = 8;
+    const MAX_PW      = 128;
+    let   pendingEmail = "";
+
+    if (localStorage.getItem(TOKEN_KEY)) {
+      window.location.href = "/";
+    }
+
+    function showOtpStep(email) {
+      pendingEmail = email;
+      sessionStorage.setItem(PENDING_OTP_EMAIL_KEY, email);
+      document.getElementById("otpEmailLabel").textContent = email;
+      document.getElementById("otpCode").value = "";
+      document.getElementById("stepSignup").classList.add("hidden");
+      document.getElementById("stepOtp").classList.remove("hidden");
+      document.getElementById("otpCode").focus();
+    }
+
+    // Restore pending OTP flow after accidental refresh/navigation.
+    const restoredPendingEmail = sessionStorage.getItem(PENDING_OTP_EMAIL_KEY);
+    if (restoredPendingEmail) {
+      showOtpStep(restoredPendingEmail);
+    }
+
+    function validatePassword(pw) {
+      if (pw.length < MIN_PW) return `Password must be at least ${MIN_PW} characters.`;
+      if (pw.length > MAX_PW) return `Password must be at most ${MAX_PW} characters.`;
+      if (new TextEncoder().encode(pw).length > 256) return "Password is too long (in bytes).";
+      if (!/[A-Za-z]/.test(pw) || !/[0-9]/.test(pw)) return "Password must include at least one letter and one number.";
+      return null;
+    }
+
+    document.getElementById("signupForm").addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const email    = document.getElementById("signupEmail").value.trim();
+      const password = document.getElementById("signupPassword").value;
+      const confirm  = document.getElementById("signupConfirm").value;
+      const errorEl  = document.getElementById("signupError");
+      const btn      = document.getElementById("signupBtn");
+      errorEl.classList.add("hidden");
+      btn.disabled = true;
+
+      const pwError = validatePassword(password);
+      if (pwError) {
+        errorEl.textContent = pwError;
+        errorEl.classList.remove("hidden");
+        btn.disabled = false;
+        return;
+      }
+      if (password !== confirm) {
+        errorEl.textContent = "Passwords do not match.";
+        errorEl.classList.remove("hidden");
+        btn.disabled = false;
+        return;
+      }
+
+      try {
+        const res  = await fetch("/api/v1/auth/signup", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ email, password }),
+        });
+        const data = await res.json();
+        if (!res.ok) {
+          errorEl.textContent = data.detail || "Signup failed.";
+          errorEl.classList.remove("hidden");
+          return;
+        }
+        showOtpStep(email);
+      } catch (err) {
+        errorEl.textContent = "Network error. Please try again.";
+        errorEl.classList.remove("hidden");
+      } finally {
+        btn.disabled = false;
+      }
+    });
+
+    document.getElementById("otpForm").addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const code    = document.getElementById("otpCode").value.trim();
+      const errorEl = document.getElementById("otpError");
+      const btn     = document.getElementById("otpBtn");
+      errorEl.classList.add("hidden");
+      btn.disabled = true;
+
+      const emailToVerify = pendingEmail || sessionStorage.getItem(PENDING_OTP_EMAIL_KEY) || "";
+      if (!emailToVerify) {
+        errorEl.textContent = "Signup session expired. Please sign up again to receive a new code.";
+        errorEl.classList.remove("hidden");
+        btn.disabled = false;
+        return;
+      }
+
+      try {
+        const res  = await fetch("/api/v1/auth/verify-email", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ email: emailToVerify, code }),
+        });
+        const data = await res.json();
+        if (!res.ok) {
+          errorEl.textContent = data.detail || "Verification failed.";
+          errorEl.classList.remove("hidden");
+          return;
+        }
+        sessionStorage.removeItem(PENDING_OTP_EMAIL_KEY);
+        localStorage.setItem(TOKEN_KEY, data.access_token);
+        window.location.href = "/";
+      } catch (err) {
+        errorEl.textContent = "Network error. Please try again.";
+        errorEl.classList.remove("hidden");
+      } finally {
+        btn.disabled = false;
+      }
+    });
+
+    document.getElementById("backToSignup").addEventListener("click", (e) => {
+      e.preventDefault();
+      sessionStorage.removeItem(PENDING_OTP_EMAIL_KEY);
+      pendingEmail = "";
+      document.getElementById("stepOtp").classList.add("hidden");
+      document.getElementById("stepSignup").classList.remove("hidden");
+    });
+  </script>
+</body>
+</html>

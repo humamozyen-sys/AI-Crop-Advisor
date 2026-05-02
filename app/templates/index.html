@@ -1,0 +1,420 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Crop Advisor</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+<div class="app-shell" id="appShell">
+
+  <!-- ══════════════════ LEFT SIDEBAR ══════════════════ -->
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-top">
+
+      <!-- Brand -->
+      <div class="sidebar-brand">
+        <div class="sidebar-logo">🌾</div>
+        <span class="sidebar-brand-name">Crop Advisor</span>
+      </div>
+
+      <!-- Main nav -->
+      <nav class="sidebar-nav">
+        <a class="nav-item nav-active" data-view="welcome" id="navChatItem" href="#">
+          <span class="nav-icon">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          </span>
+          <span class="nav-label">AI Chat</span>
+        </a>
+        <a class="nav-item" data-view="history" id="navHistoryItem" href="#">
+          <span class="nav-icon">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </span>
+          <span class="nav-label">History</span>
+        </a>
+        <a class="nav-item" href="/login" id="navLoginBtn">
+          <span class="nav-icon">🔑</span>
+          <span class="nav-label">Login</span>
+        </a>
+        <a class="nav-item nav-item-primary" href="/signup" id="navSignupBtn">
+          <span class="nav-icon">✨</span>
+          <span class="nav-label">Sign Up</span>
+        </a>
+      </nav>
+
+      <!-- Settings & Help (shown when logged in) -->
+      <div class="sidebar-section hidden" id="settingsSection">
+        <div class="sidebar-section-label">Settings &amp; Help</div>
+        <nav class="sidebar-nav">
+          <a class="nav-item" data-view="settings" id="navSettingsItem" href="#">
+            <span class="nav-icon">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+            </span>
+            <span class="nav-label">Settings</span>
+          </a>
+          <a class="nav-item" id="navHelpBtn" href="#">
+            <span class="nav-icon">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+            </span>
+            <span class="nav-label">Help</span>
+          </a>
+        </nav>
+      </div>
+
+    </div><!-- /sidebar-top -->
+
+    <div class="sidebar-bottom">
+      <!-- Theme toggle -->
+      <div class="theme-toggle-row">
+        <button class="theme-btn theme-btn-active" id="themeLightBtn">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+          Light
+        </button>
+        <button class="theme-btn" id="themeDarkBtn">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          Dark
+        </button>
+      </div>
+
+      <!-- User profile (shown when logged in) -->
+      <div class="user-profile-row hidden" id="userProfileRow">
+        <div class="user-avatar" id="userAvatar">U</div>
+        <div class="user-info-wrap">
+          <div class="user-display-name" id="userDisplayName">User</div>
+          <div class="user-display-email" id="userDisplayEmail">user@example.com</div>
+        </div>
+        <button class="btn-logout" id="authLogoutBtn" title="Logout">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg>
+        </button>
+      </div>
+    </div><!-- /sidebar-bottom -->
+
+  </aside>
+
+  <!-- ══════════════════ MAIN CONTENT ══════════════════ -->
+  <main class="main-content" id="mainContent">
+
+    <!-- VIEW: Welcome -->
+    <div class="view view-active" id="viewWelcome">
+      <div class="welcome-center">
+        <h1 class="welcome-title">Welcome to AI Crop Advisor</h1>
+        <p class="welcome-subtitle">Get started by describing your crop problem and AI can do the rest. Not sure where to start?</p>
+        <div class="action-cards-grid">
+          <button class="action-card" id="cardDiagnose">
+            <div class="action-card-icon action-card-icon--green">🔬</div>
+            <span class="action-card-label">Diagnose Crop</span>
+            <span class="action-card-plus">+</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- VIEW: Diagnose + Results + Chat -->
+    <div class="view" id="viewDiagnose">
+
+      <div class="diag-scroll-area" id="diagScrollArea">
+        <div class="view-inner">
+
+          <!-- Page header -->
+          <div class="view-header">
+            <div class="diag-ai-badge">
+              <svg width="12" height="12" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+              AI-Powered Analysis
+            </div>
+            <h2>New Diagnosis</h2>
+            <p>Describe your crop problem for an instant AI-powered diagnosis</p>
+          </div>
+
+          <!-- Section count -->
+          <div class="diag-section-meta">
+            <span class="diag-section-count">3 sections to fill in</span>
+            <span class="diag-section-dot"></span>
+            <span class="diag-section-count">Takes about 1 minute</span>
+          </div>
+
+          <form id="diagnoseForm" class="diag-form-card">
+
+            <!-- ── Block 1: Crop & Location ── -->
+            <div class="diag-block">
+              <div class="diag-block-header">
+                <span class="diag-block-icon diag-block-icon--green">
+                  <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/></svg>
+                </span>
+                Crop &amp; Location
+              </div>
+
+              <label>Crop type <span class="req">*</span>
+                <div class="crop-wrap diag-input-icon-wrap" id="cropWrap">
+                  <span class="diag-field-icon">
+                    <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path stroke-linecap="round" d="M21 21l-4.35-4.35"/></svg>
+                  </span>
+                  <input type="text" id="cropSearch" class="crop-search diag-search-field" placeholder="e.g. Wheat, Rice, Cotton, Tomato…" autocomplete="off" />
+                  <input type="hidden" name="crop" id="cropValue" />
+                  <ul class="crop-dropdown hidden" id="cropDropdown">
+                    {% for crop in crop_options %}
+                      <li class="crop-option" data-value="{{ crop.value }}" data-label="{{ crop.label }}">{{ crop.label }}</li>
+                    {% endfor %}
+                    <li class="crop-option" data-value="other" data-label="Other">Other</li>
+                  </ul>
+                </div>
+              </label>
+
+              <div id="cropOtherWrap" class="other-input-wrap" style="display:none">
+                <label>Enter your crop
+                  <input type="text" id="cropOtherInput" placeholder="Type your crop name…" />
+                </label>
+              </div>
+
+              <div class="diag-chip-row">
+                <span class="diag-chip-hint">Quick pick:</span>
+                <button type="button" class="diag-chip" onclick="quickPickCropChip('Wheat')">Wheat</button>
+                <button type="button" class="diag-chip" onclick="quickPickCropChip('Rice')">Rice</button>
+                <button type="button" class="diag-chip" onclick="quickPickCropChip('Cotton')">Cotton</button>
+                <button type="button" class="diag-chip" onclick="quickPickCropChip('Potato')">Potato</button>
+                <button type="button" class="diag-chip" onclick="quickPickCropChip('Maize')">Maize</button>
+                <button type="button" class="diag-chip" onclick="quickPickCropChip('Tomato')">Tomato</button>
+              </div>
+
+              <div class="diag-two-col">
+                <label>District
+                  <div class="district-wrap diag-input-icon-wrap" id="districtWrap">
+                    <span class="diag-field-icon">
+                      <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                    </span>
+                    <input type="text" id="districtSearch" class="district-search diag-search-field" placeholder="Type to search district…" autocomplete="off" />
+                    <input type="hidden" name="district" id="districtValue" />
+                    <ul class="district-dropdown hidden" id="districtDropdown">
+                      {% for district in district_options %}
+                        <li class="district-option"
+                            data-value="{{ district.value }}"
+                            data-label="{{ district.label }} ({{ district.climate_label }})">
+                          {{ district.label }}
+                          <span class="district-climate">({{ district.climate_label }})</span>
+                        </li>
+                      {% endfor %}
+                    </ul>
+                  </div>
+                </label>
+
+                <label>Language
+                  <div class="diag-select-wrap">
+                    <span class="diag-field-icon">
+                      <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" d="M3 5h12M9 3v2m1.048 9.5A18.022 18.022 0 016.412 9m6.088 9h7M11 21l5-10 5 10M12.751 5C11.783 10.77 8.07 15.61 3 18.129"/></svg>
+                    </span>
+                    <select name="language" required class="diag-select-field">
+                      {% for language in languages %}
+                        <option value="{{ language }}">{{ language }}</option>
+                      {% endfor %}
+                    </select>
+                    <span class="diag-select-arrow">
+                      <svg width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" d="M19 9l-7 7-7-7"/></svg>
+                    </span>
+                  </div>
+                </label>
+              </div>
+            </div>
+
+            <!-- ── Block 2: Symptoms ── -->
+            <div class="diag-block diag-block--sep">
+              <div class="diag-block-header">
+                <span class="diag-block-icon diag-block-icon--amber">
+                  <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" d="M9 12h6M9 16h6M17 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2z"/></svg>
+                </span>
+                Describe Symptoms
+              </div>
+
+              <label>What do you observe? <span class="req">*</span>
+                <textarea id="diagSymptomsTA" name="description" rows="4" placeholder="e.g. Leaves have yellow spots with brown edges, plants look wilted in the afternoon, some stems are turning dark at the base…" required maxlength="500"></textarea>
+              </label>
+              <div class="diag-textarea-meta">
+                <span class="diag-textarea-tip">Tips: mention color, spread, smell, timing</span>
+                <span id="diagCharCount" class="diag-char-count">0 / 500</span>
+              </div>
+
+              <div class="diag-symptom-chips">
+                <span class="diag-chip-hint">Common symptoms:</span>
+                <button type="button" class="diag-symptom-chip" onclick="addDiagSymptom('Yellow leaves')">Yellow leaves</button>
+                <button type="button" class="diag-symptom-chip" onclick="addDiagSymptom('Brown spots')">Brown spots</button>
+                <button type="button" class="diag-symptom-chip" onclick="addDiagSymptom('Wilting')">Wilting</button>
+                <button type="button" class="diag-symptom-chip" onclick="addDiagSymptom('White powder on leaves')">White powder</button>
+                <button type="button" class="diag-symptom-chip" onclick="addDiagSymptom('Stunted growth')">Stunted growth</button>
+                <button type="button" class="diag-symptom-chip" onclick="addDiagSymptom('Holes in leaves')">Holes in leaves</button>
+                <button type="button" class="diag-symptom-chip" onclick="addDiagSymptom('Black rot')">Black rot</button>
+                <button type="button" class="diag-symptom-chip" onclick="addDiagSymptom('Leaf curl')">Leaf curl</button>
+              </div>
+            </div>
+
+            <!-- ── Block 3: Photos ── -->
+            <div class="diag-block diag-block--sep">
+              <div class="diag-block-header">
+                <span class="diag-block-icon diag-block-icon--blue">
+                  <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"/><circle cx="12" cy="13" r="3" stroke-linecap="round"/></svg>
+                </span>
+                Upload Photos
+                <span class="diag-block-opt">Optional but recommended</span>
+              </div>
+
+              <div class="file-upload-area diag-upload-zone" id="dropArea">
+                <input type="file" name="photos" id="photos" accept="image/*" multiple />
+                <div class="diag-upload-icon-wrap">
+                  <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" d="M7 16a4 4 0 01-.88-7.903A5 5 0 1115.9 6L16 6a5 5 0 011 9.9M15 13l-3-3m0 0l-3 3m3-3v12"/></svg>
+                </div>
+                <span class="file-upload-text">Drop photos here or <span class="diag-link">browse</span></span>
+                <span class="diag-upload-sub">JPG, PNG or HEIC · Max 10 MB · 1–3 photos of affected area</span>
+              </div>
+              <div id="image-preview-grid"></div>
+
+              <div class="diag-tip-box">
+                <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" style="flex-shrink:0;margin-top:1px"><circle cx="12" cy="12" r="10"/><path stroke-linecap="round" d="M12 16v-4M12 8h.01"/></svg>
+                <span>Better photos = better diagnosis. Take close-up shots in natural daylight showing both healthy and affected parts of the plant.</span>
+              </div>
+            </div>
+
+            <!-- ── Footer / CTA ── -->
+            <div class="diag-form-footer">
+              <button type="submit" class="btn-submit diag-submit-btn">
+                <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/></svg>
+                Get AI Advice
+              </button>
+              <p class="diag-submit-hint">Results typically ready in under 10 seconds</p>
+            </div>
+
+          </form>
+
+          <section id="result" class="hidden"></section>
+
+          <div id="chatHistory" class="chat-history hidden"></div>
+
+        </div><!-- /view-inner -->
+      </div><!-- /diag-scroll-area -->
+
+      <!-- Sticky bottom chat input bar -->
+      <div class="chat-bottom-bar hidden" id="chatPanel">
+        <form id="chatForm" class="chat-bottom-form">
+          <div class="chat-bottom-inner">
+            <textarea id="chatInput" class="chat-textarea" rows="1" placeholder="Ask a follow-up question about your crop…"></textarea>
+            <button type="submit" class="btn-chat-send" title="Send">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            </button>
+          </div>
+        </form>
+      </div>
+
+    </div>
+
+    <!-- VIEW: Settings -->
+    <div class="view" id="viewSettings">
+      <div class="view-inner">
+
+        <div class="view-header">
+          <h2>Settings</h2>
+          <p>Manage your account information and security</p>
+        </div>
+
+        <div class="settings-grid">
+
+          <div class="settings-card">
+            <div class="settings-card-header">
+              <h3>Profile Information</h3>
+              <p>Update your display name</p>
+            </div>
+            <form id="profileForm">
+              <label class="form-label">Full Name
+                <input type="text" id="settingsName" placeholder="Enter your full name" />
+              </label>
+              <label class="form-label">Email Address
+                <input type="email" id="settingsEmail" placeholder="Your email" disabled />
+                <span class="field-note">Email cannot be changed</span>
+              </label>
+              <div id="profileMsg" class="settings-msg hidden"></div>
+              <button type="submit" class="btn-settings-save">Save Changes</button>
+            </form>
+          </div>
+
+          <div class="settings-card">
+            <div class="settings-card-header">
+              <h3>Change Password</h3>
+              <p>Use a strong password to keep your account secure</p>
+            </div>
+            <form id="passwordForm">
+              <label class="form-label">Current Password
+                <input type="password" id="currentPassword" placeholder="Enter current password" />
+              </label>
+              <label class="form-label">New Password
+                <input type="password" id="newPassword" placeholder="At least 8 characters with a number" />
+              </label>
+              <label class="form-label">Confirm New Password
+                <input type="password" id="confirmPassword" placeholder="Repeat new password" />
+              </label>
+              <div id="passwordMsg" class="settings-msg hidden"></div>
+              <button type="submit" class="btn-settings-save">Update Password</button>
+            </form>
+          </div>
+
+        </div>
+      </div><!-- /view-inner -->
+    </div>
+
+  </main>
+
+  <!-- ══════════════════ RIGHT PANEL ══════════════════ -->
+  <aside class="right-panel hidden" id="rightPanel">
+    <div class="right-panel-header">
+      <span class="right-panel-title">Recent Diagnoses <span id="diagCount"></span></span>
+      <button class="right-panel-menu" title="More options">•••</button>
+    </div>
+    <div class="sidebar-search-wrap right-panel-search-wrap">
+      <svg class="sidebar-search-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+        <circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/>
+      </svg>
+      <input type="text" class="sidebar-search-input" id="sidebarSearch" placeholder="Search history…" autocomplete="off" />
+      <span class="sidebar-search-kbd">⌘K</span>
+    </div>
+    <button class="new-diagnosis-btn" id="newDiagnosisBtn">
+      New Diagnosis
+      <span class="right-btn-dots">•••</span>
+    </button>
+    <div class="right-panel-list" id="recentDiagnosesList">
+      <p class="right-panel-empty">No diagnoses yet.</p>
+    </div>
+  </aside>
+
+</div><!-- /app-shell -->
+<script src="/static/app.js"></script>
+<script>
+/* ── New-form helpers (safe to run after app.js) ── */
+function quickPickCropChip(label) {
+  const opts = document.querySelectorAll('.crop-option');
+  for (const opt of opts) {
+    if (opt.dataset.label && opt.dataset.label.toLowerCase() === label.toLowerCase()) {
+      opt.dispatchEvent(new MouseEvent('mousedown', { bubbles: true }));
+      return;
+    }
+  }
+  /* fallback: open dropdown and pre-fill */
+  const cs = document.getElementById('cropSearch');
+  if (!cs) return;
+  cs.value = label;
+  cs.dispatchEvent(new Event('input', { bubbles: true }));
+  document.getElementById('cropDropdown')?.classList.remove('hidden');
+}
+
+function addDiagSymptom(text) {
+  const ta = document.getElementById('diagSymptomsTA');
+  if (!ta) return;
+  const cur = ta.value.trim();
+  ta.value = cur ? cur + ', ' + text : text;
+  const counter = document.getElementById('diagCharCount');
+  if (counter) counter.textContent = ta.value.length + ' / 500';
+  ta.focus();
+}
+
+/* Live char counter */
+document.getElementById('diagSymptomsTA')?.addEventListener('input', function () {
+  const counter = document.getElementById('diagCharCount');
+  if (counter) counter.textContent = this.value.length + ' / 500';
+});
+</script>
+</body>
+</html>

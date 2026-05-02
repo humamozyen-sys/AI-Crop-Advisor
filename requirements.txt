@@ -1,0 +1,40 @@
+# Web framework
+fastapi
+uvicorn[standard]
+python-multipart
+jinja2
+
+# Data validation
+pydantic
+pydantic-settings
+
+# AI / LLM
+anthropic
+tenacity
+langgraph
+langgraph-checkpoint-postgres
+langchain-anthropic
+langchain-core
+psycopg[binary]
+passlib[bcrypt]
+bcrypt<5
+pyjwt
+aiosmtplib
+
+# Database — async SQLAlchemy; pick ONE driver per environment
+sqlalchemy[asyncio]
+aiosqlite          # dev/SQLite
+asyncpg            # prod/PostgreSQL
+
+# Database migrations
+alembic
+
+# Vector DB + embeddings
+chromadb
+
+# Image storage
+aiofiles           # async local file I/O
+boto3              # S3 / MinIO
+
+# Environment
+python-dotenv

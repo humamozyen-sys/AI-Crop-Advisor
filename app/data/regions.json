@@ -1,0 +1,356 @@
+{
+  "lahore": {
+    "climate_zone": "hot_semi_arid",
+    "recent_weather": { "rainfall_mm_7d": 14, "avg_temp_c": 38, "humidity_pct": 52 },
+    "soil": { "ph": 7.8, "texture": "silty_loam", "organic_matter_pct": 1.2 },
+    "season": "kharif"
+  },
+  "faisalabad": {
+    "climate_zone": "hot_semi_arid",
+    "recent_weather": { "rainfall_mm_7d": 10, "avg_temp_c": 39, "humidity_pct": 48 },
+    "soil": { "ph": 8.0, "texture": "loam", "organic_matter_pct": 1.0 },
+    "season": "kharif"
+  },
+  "multan": {
+    "climate_zone": "hot_semi_arid",
+    "recent_weather": { "rainfall_mm_7d": 6, "avg_temp_c": 42, "humidity_pct": 40 },
+    "soil": { "ph": 8.1, "texture": "sandy_loam", "organic_matter_pct": 0.8 },
+    "season": "kharif"
+  },
+  "sargodha": {
+    "climate_zone": "hot_semi_arid",
+    "recent_weather": { "rainfall_mm_7d": 12, "avg_temp_c": 39, "humidity_pct": 50 },
+    "soil": { "ph": 7.9, "texture": "loam", "organic_matter_pct": 1.1 },
+    "season": "kharif"
+  },
+  "sahiwal": {
+    "climate_zone": "hot_semi_arid",
+    "recent_weather": { "rainfall_mm_7d": 11, "avg_temp_c": 40, "humidity_pct": 46 },
+    "soil": { "ph": 7.8, "texture": "silty_loam", "organic_matter_pct": 1.0 },
+    "season": "kharif"
+  },
+  "okara": {
+    "climate_zone": "hot_semi_arid",
+    "recent_weather": { "rainfall_mm_7d": 13, "avg_temp_c": 40, "humidity_pct": 47 },
+    "soil": { "ph": 7.7, "texture": "clay_loam", "organic_matter_pct": 1.1 },
+    "season": "kharif"
+  },
+  "sheikhupura": {
+    "climate_zone": "hot_semi_arid",
+    "recent_weather": { "rainfall_mm_7d": 16, "avg_temp_c": 37, "humidity_pct": 54 },
+    "soil": { "ph": 7.6, "texture": "silty_loam", "organic_matter_pct": 1.3 },
+    "season": "kharif"
+  },
+  "jhang": {
+    "climate_zone": "hot_semi_arid",
+    "recent_weather": { "rainfall_mm_7d": 9, "avg_temp_c": 40, "humidity_pct": 44 },
+    "soil": { "ph": 7.9, "texture": "sandy_loam", "organic_matter_pct": 0.9 },
+    "season": "kharif"
+  },
+  "khanewal": {
+    "climate_zone": "hot_semi_arid",
+    "recent_weather": { "rainfall_mm_7d": 8, "avg_temp_c": 41, "humidity_pct": 43 },
+    "soil": { "ph": 8.0, "texture": "loam", "organic_matter_pct": 0.9 },
+    "season": "kharif"
+  },
+  "vehari": {
+    "climate_zone": "hot_semi_arid",
+    "recent_weather": { "rainfall_mm_7d": 7, "avg_temp_c": 41, "humidity_pct": 42 },
+    "soil": { "ph": 8.1, "texture": "sandy_loam", "organic_matter_pct": 0.8 },
+    "season": "kharif"
+  },
+  "muzaffargarh": {
+    "climate_zone": "hot_semi_arid",
+    "recent_weather": { "rainfall_mm_7d": 7, "avg_temp_c": 42, "humidity_pct": 40 },
+    "soil": { "ph": 8.1, "texture": "sandy_loam", "organic_matter_pct": 0.8 },
+    "season": "kharif"
+  },
+  "dera_ghazi_khan": {
+    "climate_zone": "hot_semi_arid",
+    "recent_weather": { "rainfall_mm_7d": 6, "avg_temp_c": 43, "humidity_pct": 38 },
+    "soil": { "ph": 8.2, "texture": "sandy_loam", "organic_matter_pct": 0.7 },
+    "season": "kharif"
+  },
+  "bahawalpur": {
+    "climate_zone": "hot_dry",
+    "recent_weather": { "rainfall_mm_7d": 4, "avg_temp_c": 43, "humidity_pct": 30 },
+    "soil": { "ph": 8.3, "texture": "sandy", "organic_matter_pct": 0.5 },
+    "season": "kharif"
+  },
+  "rahim_yar_khan": {
+    "climate_zone": "hot_dry",
+    "recent_weather": { "rainfall_mm_7d": 3, "avg_temp_c": 44, "humidity_pct": 28 },
+    "soil": { "ph": 8.4, "texture": "sandy", "organic_matter_pct": 0.4 },
+    "season": "kharif"
+  },
+  "bhakkar": {
+    "climate_zone": "hot_dry",
+    "recent_weather": { "rainfall_mm_7d": 4, "avg_temp_c": 43, "humidity_pct": 32 },
+    "soil": { "ph": 8.2, "texture": "sandy_loam", "organic_matter_pct": 0.6 },
+    "season": "kharif"
+  },
+  "gujranwala": {
+    "climate_zone": "sub_tropical_humid",
+    "recent_weather": { "rainfall_mm_7d": 22, "avg_temp_c": 36, "humidity_pct": 62 },
+    "soil": { "ph": 7.5, "texture": "clay_loam", "organic_matter_pct": 1.4 },
+    "season": "kharif"
+  },
+  "sialkot": {
+    "climate_zone": "temperate",
+    "recent_weather": { "rainfall_mm_7d": 28, "avg_temp_c": 33, "humidity_pct": 65 },
+    "soil": { "ph": 7.2, "texture": "loam", "organic_matter_pct": 1.6 },
+    "season": "kharif"
+  },
+  "narowal": {
+    "climate_zone": "temperate",
+    "recent_weather": { "rainfall_mm_7d": 30, "avg_temp_c": 32, "humidity_pct": 67 },
+    "soil": { "ph": 7.1, "texture": "loam", "organic_matter_pct": 1.7 },
+    "season": "kharif"
+  },
+  "rawalpindi": {
+    "climate_zone": "temperate",
+    "recent_weather": { "rainfall_mm_7d": 35, "avg_temp_c": 30, "humidity_pct": 63 },
+    "soil": { "ph": 6.9, "texture": "clay_loam", "organic_matter_pct": 1.8 },
+    "season": "kharif"
+  },
+  "attock": {
+    "climate_zone": "temperate",
+    "recent_weather": { "rainfall_mm_7d": 25, "avg_temp_c": 31, "humidity_pct": 58 },
+    "soil": { "ph": 7.0, "texture": "loam", "organic_matter_pct": 1.5 },
+    "season": "kharif"
+  },
+  "karachi": {
+    "climate_zone": "coastal",
+    "recent_weather": { "rainfall_mm_7d": 18, "avg_temp_c": 30, "humidity_pct": 76 },
+    "soil": { "ph": 7.8, "texture": "sandy_loam", "organic_matter_pct": 0.7 },
+    "season": "kharif"
+  },
+  "hyderabad": {
+    "climate_zone": "hot_semi_arid",
+    "recent_weather": { "rainfall_mm_7d": 8, "avg_temp_c": 38, "humidity_pct": 50 },
+    "soil": { "ph": 7.9, "texture": "silty_loam", "organic_matter_pct": 0.9 },
+    "season": "kharif"
+  },
+  "mirpur_khas": {
+    "climate_zone": "hot_semi_arid",
+    "recent_weather": { "rainfall_mm_7d": 10, "avg_temp_c": 39, "humidity_pct": 52 },
+    "soil": { "ph": 7.8, "texture": "clay_loam", "organic_matter_pct": 1.0 },
+    "season": "kharif"
+  },
+  "thatta": {
+    "climate_zone": "warm_humid",
+    "recent_weather": { "rainfall_mm_7d": 24, "avg_temp_c": 32, "humidity_pct": 78 },
+    "soil": { "ph": 7.6, "texture": "silty_clay", "organic_matter_pct": 1.2 },
+    "season": "kharif"
+  },
+  "badin": {
+    "climate_zone": "warm_humid",
+    "recent_weather": { "rainfall_mm_7d": 30, "avg_temp_c": 33, "humidity_pct": 80 },
+    "soil": { "ph": 7.5, "texture": "clay", "organic_matter_pct": 1.3 },
+    "season": "kharif"
+  },
+  "sukkur": {
+    "climate_zone": "hot_dry",
+    "recent_weather": { "rainfall_mm_7d": 5, "avg_temp_c": 42, "humidity_pct": 32 },
+    "soil": { "ph": 8.2, "texture": "sandy_loam", "organic_matter_pct": 0.6 },
+    "season": "kharif"
+  },
+  "larkana": {
+    "climate_zone": "hot_dry",
+    "recent_weather": { "rainfall_mm_7d": 4, "avg_temp_c": 42, "humidity_pct": 34 },
+    "soil": { "ph": 8.1, "texture": "silty_loam", "organic_matter_pct": 0.7 },
+    "season": "kharif"
+  },
+  "jacobabad": {
+    "climate_zone": "hot_dry",
+    "recent_weather": { "rainfall_mm_7d": 2, "avg_temp_c": 46, "humidity_pct": 22 },
+    "soil": { "ph": 8.4, "texture": "sandy", "organic_matter_pct": 0.4 },
+    "season": "kharif"
+  },
+  "khairpur": {
+    "climate_zone": "hot_dry",
+    "recent_weather": { "rainfall_mm_7d": 4, "avg_temp_c": 43, "humidity_pct": 30 },
+    "soil": { "ph": 8.3, "texture": "sandy_loam", "organic_matter_pct": 0.5 },
+    "season": "kharif"
+  },
+  "ghotki": {
+    "climate_zone": "hot_dry",
+    "recent_weather": { "rainfall_mm_7d": 3, "avg_temp_c": 43, "humidity_pct": 28 },
+    "soil": { "ph": 8.3, "texture": "sandy", "organic_matter_pct": 0.5 },
+    "season": "kharif"
+  },
+  "peshawar": {
+    "climate_zone": "sub_tropical_humid",
+    "recent_weather": { "rainfall_mm_7d": 20, "avg_temp_c": 34, "humidity_pct": 58 },
+    "soil": { "ph": 7.3, "texture": "loam", "organic_matter_pct": 1.3 },
+    "season": "kharif"
+  },
+  "mardan": {
+    "climate_zone": "sub_tropical_humid",
+    "recent_weather": { "rainfall_mm_7d": 22, "avg_temp_c": 33, "humidity_pct": 60 },
+    "soil": { "ph": 7.2, "texture": "loam", "organic_matter_pct": 1.4 },
+    "season": "kharif"
+  },
+  "charsadda": {
+    "climate_zone": "sub_tropical_humid",
+    "recent_weather": { "rainfall_mm_7d": 24, "avg_temp_c": 33, "humidity_pct": 62 },
+    "soil": { "ph": 7.1, "texture": "silty_loam", "organic_matter_pct": 1.5 },
+    "season": "kharif"
+  },
+  "nowshera": {
+    "climate_zone": "sub_tropical_humid",
+    "recent_weather": { "rainfall_mm_7d": 26, "avg_temp_c": 32, "humidity_pct": 63 },
+    "soil": { "ph": 7.0, "texture": "loam", "organic_matter_pct": 1.5 },
+    "season": "kharif"
+  },
+  "swabi": {
+    "climate_zone": "sub_tropical_humid",
+    "recent_weather": { "rainfall_mm_7d": 25, "avg_temp_c": 33, "humidity_pct": 61 },
+    "soil": { "ph": 7.1, "texture": "clay_loam", "organic_matter_pct": 1.4 },
+    "season": "kharif"
+  },
+  "kohat": {
+    "climate_zone": "hot_semi_arid",
+    "recent_weather": { "rainfall_mm_7d": 14, "avg_temp_c": 35, "humidity_pct": 45 },
+    "soil": { "ph": 7.5, "texture": "loam", "organic_matter_pct": 1.1 },
+    "season": "kharif"
+  },
+  "bannu": {
+    "climate_zone": "hot_semi_arid",
+    "recent_weather": { "rainfall_mm_7d": 12, "avg_temp_c": 36, "humidity_pct": 43 },
+    "soil": { "ph": 7.6, "texture": "sandy_loam", "organic_matter_pct": 1.0 },
+    "season": "kharif"
+  },
+  "dera_ismail_khan": {
+    "climate_zone": "hot_semi_arid",
+    "recent_weather": { "rainfall_mm_7d": 10, "avg_temp_c": 38, "humidity_pct": 42 },
+    "soil": { "ph": 7.8, "texture": "sandy_loam", "organic_matter_pct": 0.9 },
+    "season": "kharif"
+  },
+  "abbottabad": {
+    "climate_zone": "temperate_highland",
+    "recent_weather": { "rainfall_mm_7d": 42, "avg_temp_c": 22, "humidity_pct": 68 },
+    "soil": { "ph": 6.6, "texture": "loam", "organic_matter_pct": 2.1 },
+    "season": "kharif"
+  },
+  "mansehra": {
+    "climate_zone": "temperate_highland",
+    "recent_weather": { "rainfall_mm_7d": 48, "avg_temp_c": 20, "humidity_pct": 70 },
+    "soil": { "ph": 6.4, "texture": "clay_loam", "organic_matter_pct": 2.3 },
+    "season": "kharif"
+  },
+  "swat": {
+    "climate_zone": "temperate_highland",
+    "recent_weather": { "rainfall_mm_7d": 50, "avg_temp_c": 18, "humidity_pct": 72 },
+    "soil": { "ph": 6.3, "texture": "loam", "organic_matter_pct": 2.5 },
+    "season": "kharif"
+  },
+  "dir": {
+    "climate_zone": "cold_semi_arid",
+    "recent_weather": { "rainfall_mm_7d": 38, "avg_temp_c": 14, "humidity_pct": 60 },
+    "soil": { "ph": 6.2, "texture": "loam", "organic_matter_pct": 2.2 },
+    "season": "kharif"
+  },
+  "chitral": {
+    "climate_zone": "cold_dry",
+    "recent_weather": { "rainfall_mm_7d": 15, "avg_temp_c": 10, "humidity_pct": 42 },
+    "soil": { "ph": 6.8, "texture": "loam", "organic_matter_pct": 1.8 },
+    "season": "kharif"
+  },
+  "quetta": {
+    "climate_zone": "cold_semi_arid",
+    "recent_weather": { "rainfall_mm_7d": 18, "avg_temp_c": 16, "humidity_pct": 44 },
+    "soil": { "ph": 7.4, "texture": "sandy_loam", "organic_matter_pct": 1.2 },
+    "season": "rabi"
+  },
+  "pishin": {
+    "climate_zone": "cold_semi_arid",
+    "recent_weather": { "rainfall_mm_7d": 16, "avg_temp_c": 15, "humidity_pct": 42 },
+    "soil": { "ph": 7.5, "texture": "loam", "organic_matter_pct": 1.1 },
+    "season": "rabi"
+  },
+  "zhob": {
+    "climate_zone": "cold_semi_arid",
+    "recent_weather": { "rainfall_mm_7d": 14, "avg_temp_c": 17, "humidity_pct": 40 },
+    "soil": { "ph": 7.6, "texture": "loam", "organic_matter_pct": 1.0 },
+    "season": "rabi"
+  },
+  "loralai": {
+    "climate_zone": "cold_semi_arid",
+    "recent_weather": { "rainfall_mm_7d": 12, "avg_temp_c": 18, "humidity_pct": 38 },
+    "soil": { "ph": 7.7, "texture": "loam", "organic_matter_pct": 1.0 },
+    "season": "rabi"
+  },
+  "kalat": {
+    "climate_zone": "cold_dry",
+    "recent_weather": { "rainfall_mm_7d": 10, "avg_temp_c": 14, "humidity_pct": 36 },
+    "soil": { "ph": 7.8, "texture": "stony_loam", "organic_matter_pct": 0.8 },
+    "season": "rabi"
+  },
+  "khuzdar": {
+    "climate_zone": "hot_semi_arid",
+    "recent_weather": { "rainfall_mm_7d": 8, "avg_temp_c": 28, "humidity_pct": 38 },
+    "soil": { "ph": 7.6, "texture": "loam", "organic_matter_pct": 0.9 },
+    "season": "rabi"
+  },
+  "turbat": {
+    "climate_zone": "hot_dry",
+    "recent_weather": { "rainfall_mm_7d": 3, "avg_temp_c": 38, "humidity_pct": 30 },
+    "soil": { "ph": 8.0, "texture": "sandy", "organic_matter_pct": 0.4 },
+    "season": "kharif"
+  },
+  "gwadar": {
+    "climate_zone": "coastal",
+    "recent_weather": { "rainfall_mm_7d": 5, "avg_temp_c": 28, "humidity_pct": 70 },
+    "soil": { "ph": 7.9, "texture": "sandy", "organic_matter_pct": 0.5 },
+    "season": "rabi"
+  },
+  "chagai": {
+    "climate_zone": "hot_dry",
+    "recent_weather": { "rainfall_mm_7d": 1, "avg_temp_c": 44, "humidity_pct": 18 },
+    "soil": { "ph": 8.5, "texture": "sandy", "organic_matter_pct": 0.3 },
+    "season": "rabi"
+  },
+  "nasirabad": {
+    "climate_zone": "hot_semi_arid",
+    "recent_weather": { "rainfall_mm_7d": 6, "avg_temp_c": 38, "humidity_pct": 40 },
+    "soil": { "ph": 8.0, "texture": "clay_loam", "organic_matter_pct": 0.8 },
+    "season": "kharif"
+  },
+  "gilgit": {
+    "climate_zone": "alpine",
+    "recent_weather": { "rainfall_mm_7d": 12, "avg_temp_c": 12, "humidity_pct": 38 },
+    "soil": { "ph": 6.5, "texture": "gravelly_loam", "organic_matter_pct": 1.5 },
+    "season": "kharif"
+  },
+  "skardu": {
+    "climate_zone": "alpine",
+    "recent_weather": { "rainfall_mm_7d": 8, "avg_temp_c": 8, "humidity_pct": 34 },
+    "soil": { "ph": 6.6, "texture": "gravelly_loam", "organic_matter_pct": 1.4 },
+    "season": "kharif"
+  },
+  "hunza": {
+    "climate_zone": "alpine",
+    "recent_weather": { "rainfall_mm_7d": 10, "avg_temp_c": 10, "humidity_pct": 36 },
+    "soil": { "ph": 6.4, "texture": "gravelly_loam", "organic_matter_pct": 1.6 },
+    "season": "kharif"
+  },
+  "diamer": {
+    "climate_zone": "alpine",
+    "recent_weather": { "rainfall_mm_7d": 14, "avg_temp_c": 11, "humidity_pct": 40 },
+    "soil": { "ph": 6.5, "texture": "gravelly_loam", "organic_matter_pct": 1.5 },
+    "season": "kharif"
+  },
+  "muzaffarabad": {
+    "climate_zone": "temperate_highland",
+    "recent_weather": { "rainfall_mm_7d": 55, "avg_temp_c": 20, "humidity_pct": 72 },
+    "soil": { "ph": 6.2, "texture": "clay_loam", "organic_matter_pct": 2.4 },
+    "season": "kharif"
+  },
+  "mirpur_ajk": {
+    "climate_zone": "temperate",
+    "recent_weather": { "rainfall_mm_7d": 40, "avg_temp_c": 26, "humidity_pct": 66 },
+    "soil": { "ph": 6.8, "texture": "loam", "organic_matter_pct": 2.0 },
+    "season": "kharif"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "crops": [
+    "rice",
+    "wheat",
+    "maize",
+    "cotton",
+    "tomato",
+    "potato",
+    "chili",
+    "onion"
+  ],
+  "districts": [
+    "district_alpha",
+    "district_beta",
+    "district_gamma"
+  ],
+  "languages": [
+    "en",
+    "simple_en"
+  ],
+  "confidence_thresholds": {
+    "high": 0.75,
+    "medium": 0.5,
+    "low": 0.0
+  },
+  "escalation_rules": {
+    "min_confidence_for_autonomous_advice": 0.55,
+    "max_repeat_no_improvement": 1
+  }
+}

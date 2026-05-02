@@ -1,0 +1,733 @@
+[
+  {
+    "id": "kb_rice_blast",
+    "crop": "rice",
+    "condition": "blast",
+    "symptoms": ["leaf spots", "diamond lesions", "drying tips", "grey center lesions", "collar rot"],
+    "risk_climate": ["warm_humid"],
+    "treatments": [
+      {
+        "type": "low_cost",
+        "category": "bio_control",
+        "action": "Remove and destroy heavily infected leaves immediately. Improve field drainage to reduce humidity."
+      },
+      {
+        "type": "medium_cost",
+        "category": "fungicide",
+        "action": "Apply tricyclazole or isoprothiolane at label dose. Use protective gear during application."
+      }
+    ],
+    "prevention": [
+      "Plant disease-tolerant or resistant variety next season.",
+      "Avoid excess nitrogen fertilizer in a single application; split into 3 doses.",
+      "Maintain proper plant spacing to allow air circulation.",
+      "Drain fields periodically to reduce leaf wetness duration."
+    ],
+    "safety_notes": [
+      "Do not spray during strong wind or when rain is expected within 6 hours.",
+      "Follow pre-harvest interval stated on the fungicide label.",
+      "Wear mask, gloves, and goggles while mixing and applying fungicide."
+    ]
+  },
+  {
+    "id": "kb_rice_bacterial_leaf_blight",
+    "crop": "rice",
+    "condition": "bacterial_leaf_blight",
+    "symptoms": ["water-soaked leaf margins", "yellow stripe along leaf edge", "wilting seedlings", "kresek symptom", "milky or yellow exudate"],
+    "risk_climate": ["warm_humid"],
+    "treatments": [
+      {
+        "type": "low_cost",
+        "category": "bio_control",
+        "action": "Drain fields and remove infected plant debris. Avoid wounding plants during tillering."
+      },
+      {
+        "type": "medium_cost",
+        "category": "bactericide",
+        "action": "Apply copper-based bactericide as a foliar spray. Do not use excessive nitrogen after infection is seen."
+      }
+    ],
+    "prevention": [
+      "Use certified disease-free seed.",
+      "Avoid high nitrogen doses that promote lush, susceptible growth.",
+      "Maintain proper water management; avoid deep flooding.",
+      "Plant resistant varieties when available."
+    ],
+    "safety_notes": [
+      "Copper-based sprays are toxic to fish; keep away from water bodies.",
+      "Wear protective clothing during application."
+    ]
+  },
+  {
+    "id": "kb_rice_brown_planthopper",
+    "crop": "rice",
+    "condition": "brown_planthopper",
+    "symptoms": ["hopperburn", "circular dead patches", "plants drying from base", "honeydew deposits", "sooty mold on leaves"],
+    "risk_climate": ["warm_humid"],
+    "treatments": [
+      {
+        "type": "low_cost",
+        "category": "bio_control",
+        "action": "Drain field for 3-4 days to expose nymphs. Release predatory spiders and mirid bugs where available."
+      },
+      {
+        "type": "medium_cost",
+        "category": "insecticide",
+        "action": "Apply buprofezin or imidacloprid only when infestation exceeds threshold (10 hoppers per hill). Target the base of plants."
+      }
+    ],
+    "prevention": [
+      "Avoid continuous use of broad-spectrum insecticides that kill natural enemies.",
+      "Plant resistant varieties.",
+      "Synchronize planting with neighboring fields to break pest cycle.",
+      "Avoid excessive nitrogen which attracts hoppers."
+    ],
+    "safety_notes": [
+      "Imidacloprid is highly toxic to bees; do not spray during flowering.",
+      "Keep children and livestock away from treated field for 48 hours."
+    ]
+  },
+  {
+    "id": "kb_rice_sheath_blight",
+    "crop": "rice",
+    "condition": "sheath_blight",
+    "symptoms": ["oval lesions on leaf sheath", "green-grey water-soaked patches", "white mycelium at base", "lodging of plants", "sclerotia on sheath"],
+    "risk_climate": ["warm_humid"],
+    "treatments": [
+      {
+        "type": "low_cost",
+        "category": "bio_control",
+        "action": "Reduce plant density. Remove sclerotia from water surface. Apply Trichoderma-based biocontrol at root zone."
+      },
+      {
+        "type": "medium_cost",
+        "category": "fungicide",
+        "action": "Apply validamycin or hexaconazole when disease reaches 20% incidence. Spray at base of plants."
+      }
+    ],
+    "prevention": [
+      "Reduce seeding rate to improve airflow.",
+      "Split nitrogen application to avoid lush growth.",
+      "Collect and remove sclerotia floating on water before transplanting.",
+      "Avoid high humidity by periodic drainage."
+    ],
+    "safety_notes": [
+      "Validamycin is relatively safe but follow label directions.",
+      "Do not apply near fish ponds; fungicides harm aquatic life."
+    ]
+  },
+  {
+    "id": "kb_wheat_leaf_rust",
+    "crop": "wheat",
+    "condition": "leaf_rust",
+    "symptoms": ["orange-brown pustules on leaves", "powdery rust spores", "yellowing around pustules", "premature leaf death"],
+    "risk_climate": ["moderate", "warm_humid"],
+    "treatments": [
+      {
+        "type": "low_cost",
+        "category": "bio_control",
+        "action": "Remove and burn heavily infected plant material. Improve field drainage and reduce canopy humidity."
+      },
+      {
+        "type": "medium_cost",
+        "category": "fungicide",
+        "action": "Apply propiconazole or tebuconazole at flag leaf stage or at first sign of pustules."
+      }
+    ],
+    "prevention": [
+      "Plant certified rust-resistant variety.",
+      "Sow at recommended time to avoid high-risk periods.",
+      "Monitor fields regularly during heading stage.",
+      "Avoid dense planting to reduce canopy humidity."
+    ],
+    "safety_notes": [
+      "Observe pre-harvest interval of at least 14 days for triazole fungicides.",
+      "Wear protective mask and gloves during application."
+    ]
+  },
+  {
+    "id": "kb_wheat_powdery_mildew",
+    "crop": "wheat",
+    "condition": "powdery_mildew",
+    "symptoms": ["white powdery coating on leaves", "white mycelium patches", "yellowing beneath white patches", "stunted ears"],
+    "risk_climate": ["moderate", "warm_humid"],
+    "treatments": [
+      {
+        "type": "low_cost",
+        "category": "bio_control",
+        "action": "Remove infected leaves early. Apply diluted neem oil spray as a first response."
+      },
+      {
+        "type": "medium_cost",
+        "category": "fungicide",
+        "action": "Apply sulfur-based fungicide or triadimefon at first sign. Repeat after 14 days if needed."
+      }
+    ],
+    "prevention": [
+      "Use resistant variety.",
+      "Avoid excessive nitrogen that causes lush susceptible growth.",
+      "Ensure good air circulation by avoiding overcrowding.",
+      "Remove crop debris after harvest."
+    ],
+    "safety_notes": [
+      "Do not apply sulfur-based fungicides when temperature exceeds 30°C; risk of phytotoxicity.",
+      "Wear protective clothing during all spray applications."
+    ]
+  },
+  {
+    "id": "kb_wheat_aphids",
+    "crop": "wheat",
+    "condition": "aphid_infestation",
+    "symptoms": ["clusters of small insects on stems and leaves", "sticky honeydew on leaves", "sooty mold growth", "yellowing and curling leaves", "stunted spikes"],
+    "risk_climate": ["moderate", "hot_dry"],
+    "treatments": [
+      {
+        "type": "low_cost",
+        "category": "bio_control",
+        "action": "Spray water jets to dislodge aphids. Encourage natural enemies like ladybugs and lacewings."
+      },
+      {
+        "type": "medium_cost",
+        "category": "insecticide",
+        "action": "Apply dimethoate or pirimicarb when aphid population exceeds threshold. Rotate insecticide classes."
+      }
+    ],
+    "prevention": [
+      "Monitor fields from early growth stages.",
+      "Avoid excessive nitrogen that promotes soft, attractive plant tissue.",
+      "Preserve natural enemy populations by avoiding broad-spectrum insecticides.",
+      "Use reflective mulches to deter alate aphids."
+    ],
+    "safety_notes": [
+      "Dimethoate is toxic to bees; do not apply during flowering.",
+      "Maintain buffer zone from water bodies when spraying."
+    ]
+  },
+  {
+    "id": "kb_maize_fall_armyworm",
+    "crop": "maize",
+    "condition": "fall_armyworm",
+    "symptoms": ["ragged holes in leaves", "larvae visible in whorl", "sawdust-like frass in whorl", "window-pane feeding damage", "defoliation of young plants"],
+    "risk_climate": ["warm_humid", "hot_dry", "moderate"],
+    "treatments": [
+      {
+        "type": "low_cost",
+        "category": "bio_control",
+        "action": "Apply sand mixed with soil into plant whorl to kill larvae. Spray Bacillus thuringiensis (Bt) formulation early in infestation."
+      },
+      {
+        "type": "medium_cost",
+        "category": "insecticide",
+        "action": "Apply chlorantraniliprole or spinetoram when more than 1 larva per plant is found. Spray into the whorl."
+      }
+    ],
+    "prevention": [
+      "Plant early to avoid peak moth activity.",
+      "Use push-pull strategy with Napier grass as trap crop.",
+      "Release egg parasitoid Trichogramma where available.",
+      "Monitor with pheromone traps to time spray windows accurately."
+    ],
+    "safety_notes": [
+      "Chlorantraniliprole is toxic to earthworms; avoid excessive ground application.",
+      "Use personal protective equipment during spraying.",
+      "Keep treated area secured for 24 hours after application."
+    ]
+  },
+  {
+    "id": "kb_maize_northern_leaf_blight",
+    "crop": "maize",
+    "condition": "northern_leaf_blight",
+    "symptoms": ["long cigar-shaped grey-green lesions", "lesions starting on lower leaves", "tan lesions with wavy margins", "premature leaf death"],
+    "risk_climate": ["moderate", "warm_humid"],
+    "treatments": [
+      {
+        "type": "low_cost",
+        "category": "bio_control",
+        "action": "Remove lower infected leaves. Improve drainage and avoid overhead irrigation."
+      },
+      {
+        "type": "medium_cost",
+        "category": "fungicide",
+        "action": "Apply mancozeb or azoxystrobin at tasseling if disease is progressing. Follow label dosage."
+      }
+    ],
+    "prevention": [
+      "Plant resistant hybrid varieties.",
+      "Rotate with non-host crops like soybean.",
+      "Remove crop debris after harvest to reduce inoculum.",
+      "Avoid planting into fields with high disease history."
+    ],
+    "safety_notes": [
+      "Mancozeb contains manganese and zinc; do not apply near water bodies.",
+      "Follow pre-harvest interval on product label."
+    ]
+  },
+  {
+    "id": "kb_maize_nitrogen_deficiency",
+    "crop": "maize",
+    "condition": "nitrogen_deficiency",
+    "symptoms": ["yellow lower leaves", "V-shape yellowing from leaf tip", "stunted growth", "pale green plants", "thin spindly stalks"],
+    "risk_climate": ["hot_dry", "moderate", "warm_humid"],
+    "treatments": [
+      {
+        "type": "low_cost",
+        "category": "soil_conditioner",
+        "action": "Apply compost or farmyard manure near root zone immediately. Mix into top 5 cm of soil."
+      },
+      {
+        "type": "medium_cost",
+        "category": "fertilizer",
+        "action": "Apply urea or ammonium nitrate as a split dose at V4 and V8 growth stages. Match dosage to soil test results."
+      }
+    ],
+    "prevention": [
+      "Conduct soil testing before every planting season.",
+      "Use integrated nutrient management combining organic and mineral fertilizers.",
+      "Apply nitrogen in split doses to reduce leaching losses.",
+      "Practice crop rotation with legumes to fix atmospheric nitrogen."
+    ],
+    "safety_notes": [
+      "Do not over-apply nitrogen near seedling base — causes fertilizer burn.",
+      "Store fertilizers in dry, well-ventilated space away from children."
+    ]
+  },
+  {
+    "id": "kb_maize_stalk_rot",
+    "crop": "maize",
+    "condition": "stalk_rot",
+    "symptoms": ["premature plant death", "lodging near maturity", "discolored internal stalk tissue", "shredded pith", "brown lower internodes"],
+    "risk_climate": ["hot_dry", "moderate"],
+    "treatments": [
+      {
+        "type": "low_cost",
+        "category": "bio_control",
+        "action": "Scout early and harvest promptly when 50% of plants show stalk rot. Reduce lodging losses by supporting plants."
+      },
+      {
+        "type": "medium_cost",
+        "category": "fungicide",
+        "action": "Apply trifloxystrobin + tebuconazole mixture as a seed treatment for next season's crop."
+      }
+    ],
+    "prevention": [
+      "Avoid water stress during grain fill by proper irrigation scheduling.",
+      "Balance potassium and phosphorus fertilization to improve stalk strength.",
+      "Plant at recommended density; avoid overcrowding.",
+      "Scout for stalk rot 6 weeks before expected harvest."
+    ],
+    "safety_notes": [
+      "Infected stalks make poor silage; avoid feeding severely rotted stalks to livestock.",
+      "Follow proper storage protocols for harvested grain."
+    ]
+  },
+  {
+    "id": "kb_cotton_bollworm",
+    "crop": "cotton",
+    "condition": "bollworm",
+    "symptoms": ["holes in bolls", "chewed leaves", "larvae visible inside bolls", "premature boll shedding", "frass near entry holes"],
+    "risk_climate": ["hot_dry", "moderate"],
+    "treatments": [
+      {
+        "type": "low_cost",
+        "category": "bio_control",
+        "action": "Install pheromone traps (5 per hectare). Collect and destroy egg masses. Release Trichogramma wasps."
+      },
+      {
+        "type": "medium_cost",
+        "category": "insecticide",
+        "action": "Apply profenofos or emamectin benzoate when infestation exceeds 5% damaged squares. Rotate chemical classes."
+      }
+    ],
+    "prevention": [
+      "Use Bt cotton varieties where available.",
+      "Use trap crops like sunflower or sorghum around the field perimeter.",
+      "Practice field sanitation: remove crop residue after harvest.",
+      "Avoid repeated use of same insecticide class to prevent resistance."
+    ],
+    "safety_notes": [
+      "Keep children, animals, and beehives away for 48 hours after spraying.",
+      "Emamectin benzoate is extremely toxic to aquatic organisms.",
+      "Wear full PPE during mixing and application."
+    ]
+  },
+  {
+    "id": "kb_cotton_whitefly",
+    "crop": "cotton",
+    "condition": "whitefly",
+    "symptoms": ["white cloud of insects when plant disturbed", "yellowing leaves", "sticky honeydew on leaves", "sooty mold", "silvery or bronze leaf discolouration"],
+    "risk_climate": ["hot_dry", "moderate"],
+    "treatments": [
+      {
+        "type": "low_cost",
+        "category": "bio_control",
+        "action": "Use yellow sticky traps to monitor and reduce adult population. Apply neem-based spray (5 ml/litre) on undersides of leaves."
+      },
+      {
+        "type": "medium_cost",
+        "category": "insecticide",
+        "action": "Apply spiromesifen, buprofezin, or flonicamid. Alternate modes of action to avoid resistance. Target undersides of leaves."
+      }
+    ],
+    "prevention": [
+      "Avoid excessive nitrogen applications.",
+      "Remove and destroy heavily infested leaves.",
+      "Encourage natural predators such as Encarsia parasitoid wasps.",
+      "Monitor regularly from seedling stage."
+    ],
+    "safety_notes": [
+      "Highly toxic to beneficial insects; spray in early morning or evening.",
+      "Do not apply when bees are active in the field."
+    ]
+  },
+  {
+    "id": "kb_cotton_leaf_curl_virus",
+    "crop": "cotton",
+    "condition": "cotton_leaf_curl_virus",
+    "symptoms": ["upward curling of leaf margins", "vein thickening and enation", "stunted plant growth", "dark green leaves", "loss of boll setting"],
+    "risk_climate": ["hot_dry", "moderate"],
+    "treatments": [
+      {
+        "type": "low_cost",
+        "category": "bio_control",
+        "action": "Rogue out infected plants immediately. Control the whitefly vector using neem oil spray to slow disease spread."
+      },
+      {
+        "type": "medium_cost",
+        "category": "insecticide",
+        "action": "Apply imidacloprid or thiamethoxam to control whitefly vector early in the season."
+      }
+    ],
+    "prevention": [
+      "Plant resistant varieties.",
+      "Control whitefly population from seedling stage.",
+      "Remove and destroy alternate host weeds around the field.",
+      "Avoid late planting which exposes crop to high whitefly populations."
+    ],
+    "safety_notes": [
+      "Infected plants cannot be cured; focus on vector control and roguing.",
+      "Neonicotinoids are toxic to pollinators; do not apply during flowering."
+    ]
+  },
+  {
+    "id": "kb_tomato_late_blight",
+    "crop": "tomato",
+    "condition": "late_blight",
+    "symptoms": ["water-soaked lesions on leaves", "brown leaf patches", "white sporulation on leaf undersides", "fruit rot with brown leather-like spots", "rapid plant collapse"],
+    "risk_climate": ["warm_humid", "moderate"],
+    "treatments": [
+      {
+        "type": "low_cost",
+        "category": "bio_control",
+        "action": "Prune and remove infected plant parts immediately. Avoid overhead irrigation especially in evenings."
+      },
+      {
+        "type": "medium_cost",
+        "category": "fungicide",
+        "action": "Apply metalaxyl-M + mancozeb or cymoxanil + mancozeb. Spray preventively every 7 days during wet weather."
+      }
+    ],
+    "prevention": [
+      "Use disease-free or certified seed and transplants.",
+      "Keep proper plant spacing (60 cm) for adequate airflow.",
+      "Stake plants and train growth upward to reduce leaf wetness.",
+      "Avoid irrigation late in the evening."
+    ],
+    "safety_notes": [
+      "Wear mask and gloves while mixing spray solution.",
+      "Do not harvest within 7 days of last metalaxyl application.",
+      "Dispose of infected plant material away from the field; do not compost."
+    ]
+  },
+  {
+    "id": "kb_tomato_early_blight",
+    "crop": "tomato",
+    "condition": "early_blight",
+    "symptoms": ["dark brown spots with concentric rings", "target-board pattern on leaves", "yellowing around lesions", "defoliation from bottom up", "stem canker near soil"],
+    "risk_climate": ["moderate", "warm_humid"],
+    "treatments": [
+      {
+        "type": "low_cost",
+        "category": "bio_control",
+        "action": "Remove lower infected leaves. Apply Trichoderma viride biological agent at root zone. Mulch around plants."
+      },
+      {
+        "type": "medium_cost",
+        "category": "fungicide",
+        "action": "Apply mancozeb or chlorothalonil at first sign. Alternate with azoxystrobin to prevent resistance."
+      }
+    ],
+    "prevention": [
+      "Use resistant varieties.",
+      "Avoid overhead irrigation; use drip irrigation.",
+      "Rotate crop with cereals or legumes for at least 2 seasons.",
+      "Maintain good field hygiene; remove crop debris promptly."
+    ],
+    "safety_notes": [
+      "Chlorothalonil is a potential carcinogen; wear full protective gear.",
+      "Keep spray solution away from eyes and skin.",
+      "Observe pre-harvest interval of 7 days."
+    ]
+  },
+  {
+    "id": "kb_tomato_fusarium_wilt",
+    "crop": "tomato",
+    "condition": "fusarium_wilt",
+    "symptoms": ["wilting during hottest part of day", "yellowing and browning of lower leaves", "brown discolouration in stem vascular tissue", "one-sided wilting", "plant death"],
+    "risk_climate": ["hot_dry", "warm_humid"],
+    "treatments": [
+      {
+        "type": "low_cost",
+        "category": "bio_control",
+        "action": "Remove and destroy infected plants. Solarize soil with transparent plastic for 6 weeks before replanting."
+      },
+      {
+        "type": "medium_cost",
+        "category": "soil_conditioner",
+        "action": "Apply Trichoderma harzianum to soil before transplanting. Use biological seed treatment where available."
+      }
+    ],
+    "prevention": [
+      "Plant Fusarium-resistant or tolerant varieties.",
+      "Do not replant tomato or related crops in infected soil for 3-4 seasons.",
+      "Maintain soil pH between 6.5 and 7 to reduce fungal survival.",
+      "Avoid excessive nitrogen; ensure balanced potassium levels."
+    ],
+    "safety_notes": [
+      "Infected plants cannot recover; remove promptly to stop soil contamination.",
+      "Sanitize digging tools between plants to avoid spreading inoculum."
+    ]
+  },
+  {
+    "id": "kb_potato_late_blight",
+    "crop": "potato",
+    "condition": "late_blight",
+    "symptoms": ["dark water-soaked lesions on leaves", "white sporulation on leaf undersides", "brown rot on tubers", "rapid whole plant collapse", "foul odour from rotting tubers"],
+    "risk_climate": ["warm_humid", "moderate"],
+    "treatments": [
+      {
+        "type": "low_cost",
+        "category": "bio_control",
+        "action": "Remove and destroy infected foliage immediately. Avoid irrigation during high humidity periods."
+      },
+      {
+        "type": "medium_cost",
+        "category": "fungicide",
+        "action": "Apply cymoxanil or fluopicolide preventively. Begin spraying at tuber initiation and repeat every 7-10 days."
+      }
+    ],
+    "prevention": [
+      "Plant certified disease-free seed tubers.",
+      "Use resistant or tolerant varieties such as Sarpo Mira.",
+      "Ensure good drainage in the field and around ridges.",
+      "Destroy volunteer potato plants that host the pathogen."
+    ],
+    "safety_notes": [
+      "Do not harvest until 14 days after last fungicide application.",
+      "Store harvested tubers in cool, dry, ventilated storage.",
+      "Dispose of infected foliage; do not compost."
+    ]
+  },
+  {
+    "id": "kb_potato_common_scab",
+    "crop": "potato",
+    "condition": "common_scab",
+    "symptoms": ["rough corky scabs on tuber skin", "raised or pitted lesions on tubers", "star-cracking of tubers", "no visible foliar symptoms"],
+    "risk_climate": ["hot_dry", "moderate"],
+    "treatments": [
+      {
+        "type": "low_cost",
+        "category": "bio_control",
+        "action": "Maintain adequate soil moisture especially during tuber initiation (3-6 weeks after emergence). Apply sulfur to lower soil pH."
+      },
+      {
+        "type": "medium_cost",
+        "category": "soil_conditioner",
+        "action": "Apply acidifying fertilizers such as ammonium sulfate to lower soil pH below 5.5 where scab risk is high."
+      }
+    ],
+    "prevention": [
+      "Plant scab-resistant varieties.",
+      "Maintain consistent soil moisture at tuber initiation.",
+      "Rotate with cereals or brassicas for at least 3 seasons.",
+      "Use clean, certified seed tubers."
+    ],
+    "safety_notes": [
+      "Disease affects tuber appearance but not internal quality.",
+      "Avoid over-liming soil in fields with scab history."
+    ]
+  },
+  {
+    "id": "kb_chili_anthracnose",
+    "crop": "chili",
+    "condition": "anthracnose",
+    "symptoms": ["sunken circular lesions on fruit", "salmon-coloured spore masses", "water-soaked fruit spots", "premature fruit drop", "twig dieback"],
+    "risk_climate": ["warm_humid", "moderate"],
+    "treatments": [
+      {
+        "type": "low_cost",
+        "category": "bio_control",
+        "action": "Remove and destroy infected fruits. Avoid overhead irrigation. Apply neem oil spray to reduce spread."
+      },
+      {
+        "type": "medium_cost",
+        "category": "fungicide",
+        "action": "Apply azoxystrobin or thiophanate-methyl at fruiting stage. Repeat every 10 days during wet weather."
+      }
+    ],
+    "prevention": [
+      "Use disease-free certified seed.",
+      "Practice crop rotation with non-solanaceous crops.",
+      "Use drip irrigation to keep foliage dry.",
+      "Maintain field hygiene and remove crop debris after harvest."
+    ],
+    "safety_notes": [
+      "Observe pre-harvest interval; most fungicides require 7-14 day PHI.",
+      "Infected fruits should not be sold or stored."
+    ]
+  },
+  {
+    "id": "kb_chili_thrips",
+    "crop": "chili",
+    "condition": "thrips_infestation",
+    "symptoms": ["silvery streaks on leaves", "distorted and curled leaves", "scarred fruit surface", "bronzing of leaf underside", "tip burn of growing point"],
+    "risk_climate": ["hot_dry", "moderate"],
+    "treatments": [
+      {
+        "type": "low_cost",
+        "category": "bio_control",
+        "action": "Use blue sticky traps (2 per 10 m row) to monitor and mass-trap adults. Apply spinosad-based spray at early infestation."
+      },
+      {
+        "type": "medium_cost",
+        "category": "insecticide",
+        "action": "Apply fipronil or abamectin alternately. Focus spray on undersides of leaves and growing points."
+      }
+    ],
+    "prevention": [
+      "Irrigate regularly during dry periods to reduce dust that attracts thrips.",
+      "Plant border crops like maize or sorghum as windbreaks.",
+      "Monitor weekly using sticky traps from seedling stage.",
+      "Avoid water stress which makes plants more attractive to thrips."
+    ],
+    "safety_notes": [
+      "Abamectin is toxic to bees and aquatic organisms.",
+      "Use PPE and maintain spray buffer from water sources."
+    ]
+  },
+  {
+    "id": "kb_chili_powdery_mildew",
+    "crop": "chili",
+    "condition": "powdery_mildew",
+    "symptoms": ["white powdery coating on leaf surface", "yellowing of affected leaves", "premature defoliation", "distorted young leaves"],
+    "risk_climate": ["moderate", "hot_dry"],
+    "treatments": [
+      {
+        "type": "low_cost",
+        "category": "bio_control",
+        "action": "Apply diluted neem oil (5 ml/litre) or baking soda solution (1 tsp/litre) to affected leaves."
+      },
+      {
+        "type": "medium_cost",
+        "category": "fungicide",
+        "action": "Apply myclobutanil or sulfur-based fungicide at first sign. Repeat every 10 days during high-risk periods."
+      }
+    ],
+    "prevention": [
+      "Ensure proper plant spacing for good air circulation.",
+      "Avoid excessive nitrogen which promotes lush soft growth.",
+      "Plant in well-drained soil with full sun exposure.",
+      "Remove and dispose of infected leaves promptly."
+    ],
+    "safety_notes": [
+      "Do not apply sulfur when temperature exceeds 30°C.",
+      "Wear mask and gloves during fungicide application."
+    ]
+  },
+  {
+    "id": "kb_onion_purple_blotch",
+    "crop": "onion",
+    "condition": "purple_blotch",
+    "symptoms": ["small white lesions with purple centre", "lesions girdling the leaf", "leaf tip dieback", "purplish-brown spots on bulb scale", "secondary soft rot"],
+    "risk_climate": ["warm_humid", "moderate"],
+    "treatments": [
+      {
+        "type": "low_cost",
+        "category": "bio_control",
+        "action": "Remove infected leaves immediately. Avoid overhead irrigation. Improve drainage around beds."
+      },
+      {
+        "type": "medium_cost",
+        "category": "fungicide",
+        "action": "Apply iprodione or propiconazole at first sign. Repeat every 7-10 days. Rotate fungicide classes."
+      }
+    ],
+    "prevention": [
+      "Use disease-free seed or transplants.",
+      "Avoid dense planting.",
+      "Use drip irrigation instead of overhead sprinklers.",
+      "Maintain balanced nutrition; excess nitrogen increases susceptibility."
+    ],
+    "safety_notes": [
+      "Wear protective gear when applying fungicides.",
+      "Observe pre-harvest interval of 14 days for most fungicides."
+    ]
+  },
+  {
+    "id": "kb_onion_downy_mildew",
+    "crop": "onion",
+    "condition": "downy_mildew",
+    "symptoms": ["pale green to yellow patches on leaves", "violet-grey fuzzy sporulation on lesions", "leaf bending and collapse", "infected bulbs remain small"],
+    "risk_climate": ["warm_humid", "moderate"],
+    "treatments": [
+      {
+        "type": "low_cost",
+        "category": "bio_control",
+        "action": "Improve field drainage. Remove and destroy crop debris. Ensure adequate plant spacing."
+      },
+      {
+        "type": "medium_cost",
+        "category": "fungicide",
+        "action": "Apply mancozeb or metalaxyl-M + mancozeb preventively. Begin spraying at 4-5 leaf stage."
+      }
+    ],
+    "prevention": [
+      "Avoid irrigating in late afternoon or evening.",
+      "Plant on raised beds for better drainage.",
+      "Use certified disease-free transplants.",
+      "Rotate with non-allium crops for 2-3 seasons."
+    ],
+    "safety_notes": [
+      "Do not apply fungicide with 14 days of harvest.",
+      "Mancozeb is a possible carcinogen; wear respiratory protection."
+    ]
+  },
+  {
+    "id": "kb_onion_thrips",
+    "crop": "onion",
+    "condition": "thrips_infestation",
+    "symptoms": ["silvery-white streaks on leaves", "distorted leaf tips", "stunted bulb growth", "bronzing and browning of foliage", "presence of tiny insects in leaf folds"],
+    "risk_climate": ["hot_dry", "moderate"],
+    "treatments": [
+      {
+        "type": "low_cost",
+        "category": "bio_control",
+        "action": "Spray overhead irrigation to dislodge and drown thrips. Apply spinosad or neem oil spray alternately."
+      },
+      {
+        "type": "medium_cost",
+        "category": "insecticide",
+        "action": "Apply fipronil or lambda-cyhalothrin when infestation exceeds 1 thrips per leaf. Focus on leaf base and folds."
+      }
+    ],
+    "prevention": [
+      "Maintain adequate soil moisture to reduce thrips multiplication.",
+      "Use reflective mulch to deter adults.",
+      "Monitor with blue sticky traps weekly.",
+      "Avoid planting near grain storage areas where thrips populations build."
+    ],
+    "safety_notes": [
+      "Lambda-cyhalothrin is toxic to bees and aquatic life.",
+      "Apply in early morning or evening to avoid beneficial insect exposure."
+    ]
+  }
+]

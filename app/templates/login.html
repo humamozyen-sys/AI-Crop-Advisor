@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login — AI Crop Advisor</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+  <script>
+    (function(){
+      var t = localStorage.getItem("crop_advisor_theme");
+      if (t) document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+</head>
+<body>
+  <div class="auth-page">
+    <div class="auth-card">
+      <div class="auth-brand">
+        <span class="auth-brand-icon">🌾</span>
+        <h1 class="auth-brand-title">AI Crop Advisor</h1>
+      </div>
+      <h2 class="auth-card-title">Welcome back</h2>
+      <form id="loginForm">
+        <label class="form-label">Email
+          <input type="email" id="loginEmail" required placeholder="you@example.com" />
+        </label>
+        <label class="form-label">Password
+          <input type="password" id="loginPassword" required placeholder="••••••••" />
+        </label>
+        <div id="loginError" class="form-error hidden"></div>
+        <button type="submit" class="btn-submit" id="loginBtn">Login</button>
+      </form>
+      <p class="auth-switch">No account? <a href="/signup">Sign up</a></p>
+    </div>
+  </div>
+  <script>
+    const TOKEN_KEY = "crop_advisor_jwt";
+
+    if (localStorage.getItem(TOKEN_KEY)) {
+      window.location.href = "/";
+    }
+
+    document.getElementById("loginForm").addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const email    = document.getElementById("loginEmail").value.trim();
+      const password = document.getElementById("loginPassword").value;
+      const errorEl  = document.getElementById("loginError");
+      const btn      = document.getElementById("loginBtn");
+      errorEl.classList.add("hidden");
+      btn.disabled = true;
+
+      try {
+        const res  = await fetch("/api/v1/auth/login", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ email, password }),
+        });
+        const data = await res.json();
+        if (!res.ok) {
+          errorEl.textContent = data.detail || "Login failed.";
+          errorEl.classList.remove("hidden");
+          return;
+        }
+        localStorage.setItem(TOKEN_KEY, data.access_token);
+        window.location.href = "/";
+      } catch (err) {
+        errorEl.textContent = "Network error. Please try again.";
+        errorEl.classList.remove("hidden");
+      } finally {
+        btn.disabled = false;
+      }
+    });
+  </script>
+</body>
+</html>
