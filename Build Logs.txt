@@ -1,0 +1,26 @@
+Few Build Logs:
+1- translate the mentioned below business need into a working AI-powered solution
+
+<Project description>
+"Our farming cooperative serves 2,000+ small farmers who can't afford agronomists. When they see something wrong with their crops, they don't know what it is or what to do. We want a system where a farmer describes or photographs their crop problem and gets back a likely diagnosis, treatment options, preventive measures, and local supplier contacts for treatments."
+</Project description>
+<client requirements>
+Client requirements: Must handle descriptions in simple language (many farmers aren't technical), work with photo uploads, provide treatments accessible to small-scale farmers (not just industrial solutions), and account for local climate and soil conditions.
+<client requirements>
+
+2- Implement the plan as specified, it is attached for your reference. Do NOT edit the plan file itself.
+
+3- To-do's from the plan have already been created. Do not create them again. Mark them as in_progress as you work, starting with the first one. Don't stop until you have completed all the to-dos.
+
+4- yes I want you upgrade it to true model inference.  Use the existing orchestration along with LLM capibilities  (image model + LLM + vector retrieval). Use RAG pipeline to improve results. 
+For API use Claude API
+
+5- look into my project and tell me which technologies i have used, which libraries , which features i have implemeneted
+
+6- on my FE,  the hidden <div> below the select doesnot becomes visible with a fade-in animation when i select "other" option from crop and district field on FE 
+(attached a screenshot too)
+
+7- don't show history below it. just by clicking upon this button, it should toggle all the chat history which is on right side of screen (screenshot attached)
+
+8- You are a top UI designer. you have to analyze and impore the "new diagnosis " form according to current UI.
+Install tailwind and make it better
